@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master the Cube</title>
+    <meta name="description" content="Learn how to solve a Rubik's cube step-by-step: from the yellow daisy to the final corners.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Master the <span class="text-gradient">Cube</span></h1>
+            <p>Your beautiful, step-by-step guide to solving the Rubik's Cube.</p>
+            <a href="#steps" class="btn-primary">Start Solving</a>
+        </div>
+    </header>
+
+    <main id="steps" class="container">
+        <!-- Step 1 -->
+        <section class="step-card">
+            <div class="step-number">01</div>
+            <div class="step-content">
+                <h2>The Yellow Daisy</h2>
+                <p>Start by finding the yellow center piece. Your goal is to surround it with four white edge pieces, creating a pattern that looks like a daisy. Don't worry about the corners for now!</p>
+            </div>
+            <div class="step-visual">
+                <div class="cube-face">
+                    <div class="cell dark"></div><div class="cell white"></div><div class="cell dark"></div>
+                    <div class="cell white"></div><div class="cell yellow"></div><div class="cell white"></div>
+                    <div class="cell dark"></div><div class="cell white"></div><div class="cell dark"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 2 -->
+        <section class="step-card">
+            <div class="step-number">02</div>
+            <div class="step-content">
+                <h2>The White Cross</h2>
+                <p>Match the side color of each white edge piece in your daisy to its corresponding center. Then, rotate that face 180 degrees so the white edge joins the white center on the bottom. You'll end up with a white cross!</p>
+            </div>
+            <div class="step-visual">
+                <div class="cube-face">
+                    <div class="cell dark"></div><div class="cell white"></div><div class="cell dark"></div>
+                    <div class="cell white"></div><div class="cell white"></div><div class="cell white"></div>
+                    <div class="cell dark"></div><div class="cell white"></div><div class="cell dark"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 3 -->
+        <section class="step-card">
+            <div class="step-number">03</div>
+            <div class="step-content">
+                <h2>The Corners</h2>
+                <p>Now, insert the white corner pieces. Look at the colors on the corner pieces and place them between the matching center pieces. You'll complete the white face and the entire first layer (forming a "T" shape on all sides).</p>
+            </div>
+            <div class="step-visual">
+                <div class="cube-face">
+                    <div class="cell white"></div><div class="cell white"></div><div class="cell white"></div>
+                    <div class="cell white"></div><div class="cell white"></div><div class="cell white"></div>
+                    <div class="cell white"></div><div class="cell white"></div><div class="cell white"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 4 -->
+        <section class="step-card">
+            <div class="step-number">04</div>
+            <div class="step-content">
+                <h2>The Sides (Middle Layer)</h2>
+                <p>Look at the colors on the top edge pieces (that don't have yellow). Match the front color to a center piece. Then use the left or right algorithm to insert the edge into the middle layer. Repeat until the middle layer is complete.</p>
+            </div>
+            <div class="step-visual">
+                <div class="cube-face front-view">
+                    <div class="cell orange"></div><div class="cell blue"></div><div class="cell green"></div>
+                    <div class="cell red"></div><div class="cell red"></div><div class="cell red"></div>
+                    <div class="cell red"></div><div class="cell red"></div><div class="cell red"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 5 -->
+        <section class="step-card">
+            <div class="step-number">05</div>
+            <div class="step-content">
+                <h2>The Yellow Cross</h2>
+                <p>With the first two layers done, focus on the top yellow face. Use the algorithm to orient the yellow edges until you form a yellow cross. Ignore the corners for now!</p>
+            </div>
+            <div class="step-visual">
+                <div class="cube-face">
+                    <div class="cell dark"></div><div class="cell yellow"></div><div class="cell dark"></div>
+                    <div class="cell yellow"></div><div class="cell yellow"></div><div class="cell yellow"></div>
+                    <div class="cell dark"></div><div class="cell yellow"></div><div class="cell dark"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 6 -->
+        <section class="step-card">
+            <div class="step-number">06</div>
+            <div class="step-content">
+                <h2>Match The Edges</h2>
+                <p>Now make the top edges match the side center colors. Rotate the top face to match as many edges as possible, then swap the incorrect ones using the specific algorithm until all four sides align perfectly.</p>
+            </div>
+            <div class="step-visual">
+                <div class="cube-face">
+                    <div class="cell dark"></div><div class="cell yellow-edge-red"></div><div class="cell dark"></div>
+                    <div class="cell yellow-edge-blue"></div><div class="cell yellow"></div><div class="cell yellow-edge-green"></div>
+                    <div class="cell dark"></div><div class="cell yellow-edge-orange"></div><div class="cell dark"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 7 -->
+        <section class="step-card">
+            <div class="step-number">07</div>
+            <div class="step-content">
+                <h2>The Final Corners</h2>
+                <p>First, position the yellow corners in their correct spots (even if twisted). Finally, orient them so the yellow faces point up. Once you finish the algorithm, turn the bottom layer, and that's how you solve a cube!</p>
+            </div>
+            <div class="step-visual">
+                <div class="cube-face solved">
+                    <div class="cell yellow"></div><div class="cell yellow"></div><div class="cell yellow"></div>
+                    <div class="cell yellow"></div><div class="cell yellow"></div><div class="cell yellow"></div>
+                    <div class="cell yellow"></div><div class="cell yellow"></div><div class="cell yellow"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created for aspiring Speedcubers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
